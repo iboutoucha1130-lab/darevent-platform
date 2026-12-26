@@ -1,0 +1,166 @@
+/* ============================================
+   IMPORT POLICES (DOIT ÊTRE EN PREMIER)
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap');
+
+/* ============================================
+   IMPORT LEAFLET
+   ============================================ */
+@import 'leaflet/dist/leaflet.css';
+
+/* ============================================
+   IMPORT TAILWIND (v3 via PostCSS)
+   ============================================ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   VARIABLES DESIGN SYSTEM — DAREVENT
+   ============================================ */
+:root {
+    --de-bg: #FFFFFF;
+    --de-bg-muted: #F5F6F8;
+    --de-surface-alt: #EEF0F4;
+    --de-border: #E1E4EA;
+    --de-border-strong: #CBD1DC;
+    --de-heading: #1A1D24;
+    --de-text: #2E333D;
+    --de-text-muted: #666E7C;
+    --de-primary: #C81E51;
+    --de-primary-hover: #A61742;
+    --de-primary-soft: #FDF0F4;
+    --de-dark: #1E242B;
+    --de-dark-muted: #2C343F;
+    --de-success: #15803D;
+    --de-success-soft: #F0FDF4;
+    --de-warning: #D97706;
+    --de-warning-text: #B45309;
+    --de-warning-soft: #FFFBEB;
+    --de-danger: #B91C1C;
+    --de-danger-soft: #FEF2F2;
+    --de-star: #F59E0B;
+}
+
+/* ============================================
+   STYLES DE BASE
+   ============================================ */
+@layer base {
+    body {
+        font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+        font-size: 15px;
+        line-height: 1.6;
+        color: var(--de-text);
+        background-color: var(--de-bg);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+        color: var(--de-heading);
+        letter-spacing: -0.02em;
+    }
+
+    input, select, textarea {
+        font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    ::selection {
+        background-color: var(--de-primary-soft);
+        color: var(--de-primary);
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--de-primary);
+        outline-offset: 2px;
+    }
+}
+
+/* ============================================
+   COMPOSANTS UTILITAIRES DAREVENT
+   ============================================ */
+@layer components {
+    .de-card {
+        background-color: var(--de-bg);
+        border: 1px solid var(--de-border);
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 10px rgba(26, 29, 36, 0.06);
+        transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+
+    .de-card-hover:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(26, 29, 36, 0.11);
+        border-color: var(--de-border-strong);
+    }
+
+    .de-btn-primary {
+        background-color: var(--de-primary);
+        color: #FFFFFF;
+        font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+        font-weight: 600;
+        border-radius: 0.375rem;
+        transition: background-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .de-btn-primary:hover {
+        background-color: var(--de-primary-hover);
+    }
+
+    .de-btn-secondary {
+        background-color: var(--de-bg);
+        color: var(--de-heading);
+        border: 1px solid var(--de-border-strong);
+        font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+        font-weight: 600;
+        border-radius: 0.375rem;
+        transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .de-btn-secondary:hover {
+        background-color: var(--de-bg-muted);
+        border-color: var(--de-heading);
+    }
+
+    .de-badge {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 9999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.125rem 0.625rem;
+    }
+}
+
+/* ============================================
+   LEAFLET — ADAPTATION CHARTE DAREVENT
+   ============================================ */
+.leaflet-container {
+    font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--de-bg-muted);
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 0.5rem;
+    border: 1px solid var(--de-border);
+    box-shadow: 0 8px 22px rgba(26, 29, 36, 0.14);
+    color: var(--de-text);
+}
+
+.leaflet-popup-tip {
+    background: #FFFFFF;
+}
+
+.leaflet-popup-content {
+    margin: 12px 14px;
+}
+
+.leaflet-control-zoom a {
+    color: var(--de-heading);
+    border-color: var(--de-border);
+}
+
+.leaflet-control-zoom a:hover {
+    background-color: var(--de-bg-muted);
+    color: var(--de-primary);
+}

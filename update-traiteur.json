@@ -1,0 +1,1 @@
+{"prix_par_personne_min":320}   curl -s -X PUT http://127.0.0.1:8000/api/traiteurs/1 -H "Content-Type: application/json" -H "Authorization: Bearer 6|5cRtqp57gmxtcjburx0iZ20TSaFQRIk5WVZr9iQ5ca6b770b" -d @update-traiteur.json

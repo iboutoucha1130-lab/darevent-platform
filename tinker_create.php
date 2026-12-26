@@ -1,0 +1,1 @@
+<?php use App\Models\User; use App\Models\Prestataire; $u = User::create(['name'= Test','prenom'=,'email'=,'password'=,'role'=; $p = Prestataire::create(['user_id'=,'type'=,'nom_etablissement'= Test Gueliz','description'=,'ville_principale'=,'adresse'= Rue Test']); echo 'user_id:'.$u- prestataire_id:'.$p-

@@ -1,0 +1,1 @@
+{"nom":"Formule Prestige 2026","description":"Menu gastronomique 7 services avec live cooking","prix_par_personne":580,"nb_personnes_min":120,"nb_personnes_max":300,"actif":true}   curl -s -X POST http://127.0.0.1:8000/api/traiteurs/1/formules -H "Content-Type: application/json" -H "Authorization: Bearer 6|5cRtqp57gmxtcjburx0iZ20TSaFQRIk5WVZr9iQ5ca6b770b" -d @formule.json
